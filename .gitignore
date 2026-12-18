@@ -1,0 +1,7 @@
+bin/
+obj/
+dist/
+stage/
+all-runtimes/
+release-assets/
+*.nupkg
