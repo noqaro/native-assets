@@ -211,6 +211,7 @@ jobs:
         if: needs.resolve.outputs.should_release == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
           TAG="${{ needs.resolve.outputs.tag }}"
